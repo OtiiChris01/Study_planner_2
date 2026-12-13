@@ -1,6 +1,7 @@
 import streamlit as st
 from pathlib import Path
 import base64
+import textwrap
 
 # ==========================================
 # GRADELIFT LANDING PAGE
@@ -45,7 +46,7 @@ def get_logo():
 # CUSTOM CSS
 # ==========================================
 
-st.markdown("""
+st.markdown(textwrap.dedent(f"""
 <style>
 
 @import url(
@@ -1831,4 +1832,4 @@ st.markdown(f"""
 
 </main>
 
-""", unsafe_allow_html=True)
+"""), unsafe_allow_html=True)
